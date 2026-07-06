@@ -15,3 +15,8 @@ Cloud Agents および Cursor で作業するためのワークスペースで�
 
 `.cursor/mcp.json` にブラウザ操作用の MCP サーバー（chrome-devtools / playwright）を設定済みです。
 セットアップ手順・使い方は [docs/browser-mcp-setup.md](docs/browser-mcp-setup.md) を参照してください。
+
+## Blender MCP 連携
+
+`.cursor/mcp.json` に Blender 操作用の MCP サーバー（blender）を設定済みです。
+セットアップ手順・使い方は [docs/blender-mcp-setup.md](docs/blender-mcp-setup.md) を参照してください。
